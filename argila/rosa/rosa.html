@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="https://kit.fontawesome.com/9eeef030e1.js" crossorigin="anonymous"></script> 
+        <title>Argila Rosa</title>
+        <style>
+        body {
+            background: #d9e4bd;
+            color: black;
+            font-family: serif;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: #618b4a;
+            color: black;
+            padding: 20px 0;
+            margin: 0px;
+            width: 100%;
+        }
+        ul {
+            list-style-type:none;
+            text-align: right;
+            font-size: 25px;
+        }
+        li {
+            display: inline-block;
+            margin-right: 100px;
+        }
+        a {
+            color: black;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }   
+        p {
+            font-size: 60px;
+            list-style-type: none;
+            text-align: center;
+            margin: 30px 100px 30px 30px;
+        }
+        img {
+            border-radius: 10px;
+            height: 500px; 
+            margin-left: 25px;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px;
+        }
+        .gallery img {
+            border-radius: 10px;
+            height: 300px;
+            cursor: pointer;
+        }
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 10;
+            top: 0px;
+            left: 0px;
+            width: 100vw;
+            height: 100vh;
+            background-color: rgba(0,0,0,0.9);
+            justify-content: center;
+            align-items: center;
+        }
+        .lightbox img {
+            max-height: 90%;
+            max-width: 90%;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+        .gallery img:hover {
+        transform: scale(1.05);
+        transition: transform 0.3s ease;
+}
+        .lightbox .arrow {
+            position: absolute;
+            top: 50%;
+            font-size: 3rem;
+            color: white;
+            cursor: pointer;
+            user-select: none;
+            z-index: 11;
+        }
+        .lightbox .arrow.left {
+            left: 30px;
+        }
+        .lightbox .arrow.right {
+            right: 30px;
+        }
+        .lightbox .close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            font-size: 3rem;
+            color: white;
+            cursor: pointer;
+        }
+        .informacao p {
+            font-size: 25px;
+            line-height: 1.6;
+            text-align: justify;
+            margin: 40px auto;
+            gap: 5px;
+            align-items: left;
+            padding: 50px 50px;
+            text-indent: 3rem;
+        }
+        .button1 {
+        margin-left: 500px;
+        padding: 30px 80px;
+        font-size: 25px;
+        background-color: #618b4a;
+        color: white;
+        border: none;
+        border-radius: 100px;
+        text-decoration: none;
+        width: fit-content;
+        transition: background-color 0.3s;
+        }
+        .button1:hover {
+            background-color: hsl(99, 29%, 29%);
+        }
+
+        .footer {
+            background-color: #618b4a;
+            font-size: 25px;
+            padding: 50px 20px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap; 
+            gap: 20px;
+        }
+        .footer > div {
+            flex: 1; 
+            min-width: 250px;
+            text-align: center; 
+        }
+        .footer h3 {
+            margin-top: 0;
+        }
+        .footer p {
+            font-size: 25px;
+            margin: 5px 0;
+        }
+        .col2 i {
+            font-size: 35px;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+        .col2 i:hover {
+            color: #2f4f2f;
+        }
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div>
+                    <a href="/index.html">
+                      <img src="/index/logo.png" alt="Arteira Mah" style="height: 110px; margin-left: 20px;">
+                    </a>
+                  </div>                  
+                <ul>
+                    <li><a href="/produtos.html">Produtos</a></li>
+                    <li><a href="/beneficios.html">Benefícios</a></li>
+                    <li><a href="/ideal/ideal.html">Sabonete Ideal</a></li>
+                    <li><a href="/sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+        </header>
+        <p>Argila Rosa</p>
+        <div class="gallery">
+            <img src="/argila/rosa/ArRos.jpg" alt="Argila">
+            <img src="/argila/rosa/12a.jpg" alt="Argila">
+            <img src="/argila/rosa/12b.png" alt="Argila">
+        </div>
+        <div class="lightbox" id="lightbox">
+            <span class="close" onclick="closeLightBox()">&times; </span>
+            <img id="lightbox-img" src="" alt="Foto">
+            <span class="arrow left" onclick="changeImage(-1)">&#10094; </span>
+            <span class="arrow right" onclick="changeImage(1)">&#10095; </span>
+        </div>
+
+        <script>
+            const images = Array.from(document.querySelectorAll('.gallery img'));
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            let currentIndex = 0;
+
+        images.forEach((img,index) => {
+            img.addEventListener('click', () => {
+                currentIndex = index;
+                showImage();
+            });
+        });
+
+        function showImage() {
+            lightbox.style.display = 'flex';
+            lightboxImg.src = images[currentIndex].src;
+        }
+
+        function closeLightBox() {
+            lightbox.style.display = 'none';
+        }
+
+        function changeImage(direction) {
+            currentIndex += direction;
+            if (currentIndex < 0) currentIndex = images.length -1;
+            if (currentIndex >= images.length) currentIndex = 0;
+            showImage();
+        }
+
+        lightbox.addEventListener('click', function(e) {
+            if (e.target === lightbox) {
+                closeLightBox();
+            }
+        });
+        </script>
+    <div class="informacao">
+        <p>É indicada para peles sensíveis, delicadas, avermelhadas, com tendência alérgica ou irritadas, desidratadas, acneicas e com vasinhos e rosáceas. Ela é rica em óxido de ferro, que tem papel importante na respiração celular e na transferência de elétrons, mantendo a pele hidratada e com elasticidade.
+        </p>
+    </div>
+    </body>
+    <div class = "footer">
+        <div class = "col1">
+            <h3>Localização</h3>
+            <p> Novo Hamburgo - RS, Brasil <br> Enviamos para todo o Brasil via Correios.</p>
+        </div>
+        <div class = "col2">
+            <h3>Redes Sociais</h3>
+            <a href="https://www.facebook.com/1960045377407814?ref=_xav_ig_profile_page_web">
+                <i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/arteira.mah/">
+                <i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.threads.com/@arteira.mah?xmt=AQF0VS3o4XDNpq0CF3lR0_m_ekBEHL4zvUz8ubrLewckMbw">
+                <i class="fa-brands fa-threads"></i></a>
+        </div>
+        <div class = "col3">
+            <h3>Contato</h3>
+    <p> <i class="fa-solid fa-envelope"></i>    marciamuller_33@hotmail.com</p>
+    <p> <i class="fa-brands fa-whatsapp"></i>    +55 51 99173-0555</p>
+        </div>
+    </div>
+</html>

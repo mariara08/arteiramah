@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="https://kit.fontawesome.com/9eeef030e1.js" crossorigin="anonymous"></script> 
+        <title> Arteira Mah </title>
+        <style>
+        body {
+            background: #d9e4bd;
+            color: black;
+            font-family: serif;
+            margin: 0;
+            padding: 0;
+            
+        }    
+        header {
+            background: #618b4a;
+            color: black;
+            padding: 20px 0;
+            margin: 0px;
+            flex-direction: row;
+            width: 100%;
+        }  
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style-type:none;
+            text-align: right;
+            font-size: 25px;
+        }
+        li {
+            display: inline-block;
+            margin-right: 100px;
+        }
+        a {
+            color: black;
+        }
+        p {
+            font-size: 40px;
+            list-style-type: none;
+            text-align: center;
+            margin: 30px;
+        }
+        .product-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 40px;
+            padding: 20px;
+        }
+        .item {
+            text-align: center;
+            width: 300px;
+        }
+        .item img {
+            width: 100%;
+            height: 350px;
+            border-radius: 10px;
+            object-fit: cover;
+            transition: 0.3s;
+        }
+        .item img:hover {
+            transform: scale(1.05);
+        }
+        .item p {
+            font-size: 20px;
+            margin-top: 10px;
+            color: rgb(44, 44, 44);
+        }
+
+        .footer {
+            background-color: #618b4a;
+            font-size: 25px;
+            padding: 50px 20px;
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            flex-wrap: wrap; 
+            gap: 20px;
+        }
+        .footer > div {
+            flex: 1; 
+            min-width: 250px;
+            text-align: center; 
+        }
+        .footer h3 {
+            margin-top: 0;
+        }
+        .footer p {
+            font-size: 25px;
+            margin: 5px 0;
+        }
+        .col2 i {
+            font-size: 35px;
+            margin: 0 10px;
+            transition: color 0.3s;
+        }
+        .col2 i:hover {
+            color: #2f4f2f;
+        }
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div>
+                    <a href="index.html">
+                      <img src="/index/logo.png" alt="Arteira Mah" style="height: 110px; margin-left: 20px;">
+                    </a>
+                  </div>                  
+                <ul>
+                    <li><a href="/produtos.html">Produtos</a></li>
+                    <li><a href="/beneficios.html">Benefícios</a></li>
+                    <li><a href="/ideal/ideal.html">Sabonete Ideal</a></li>
+                    <li><a href="/sobre.html">Sobre</a></li>
+                </ul>
+            </nav>
+        </header>
+        <p> Nossos Sabonetes</p>
+        <div class = "product-gallery">
+            <div class = "item">
+                <a href="/sabonetes/sabonete1.html" target="_blank">
+                <img src="aveia e mel/sabonete1.jpeg" alt="Aveia e Mel">
+                <p>Aveia e Mel</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete2.html" target="_blank">
+                <img src="cafe/sabonete2.jpeg" alt="Café">
+                <p>Café</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete3.html" target="_blank">
+                <img src="alga/sabonete3.jpeg" alt="Algas Marinhas com Bucha Vegetal">
+                <p>Algas Marinhas com Bucha Vegetal</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete4.html" target="_blank">
+                <img src="alecrim/sabonete4.jpeg" alt="Alecrim">
+                <p>Alecrim</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete5.html" target="_blank">
+                <img src="acai/sabonete5.jpeg" alt="Açaí">
+                <p>Açaí</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete6.html" target="_blank">
+                <img src="rosa mosqueta/sabonete6.jpeg" alt="Rosa Mosqueta">
+                <p>Rosa Mosqueta</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete7.html" target="_blank">
+                <img src="aveia/sabonete7.jpeg" alt="Aveia">
+                <p>Aveia</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/argila/argila.html" target="_blank">
+                <img src="gallery/sabonete8.jpeg" alt="Argila">
+                <p>Argila</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete16.html" target="_blank">
+                <img src="gallery/sabonete9.jpeg" alt="Côco">
+                <p>Côco</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete17.html" target="_blank">
+                <img src="gallery/sabonete10.jpeg" alt="Açafrão">
+                <p>Açafrão</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete18.html" target="_blank">
+                <img src="gallery/sabonete11.jpeg" alt="Aloe Vera">
+                <p>Aloe Vera</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete19.html" target="_blank">
+                <img src="gallery/sabonete12.jpeg" alt="Gérmen de trigo">
+                <p>Gérmen de trigo</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete20.html" target="_blank">
+                <img src="gallery/sabonete14.jpeg" alt="Amêndoas">
+                <p>Amêndoas</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete21.html" target="_blank">
+                <img src="gallery/sabonete15.jpeg" alt="Calêndula">
+                <p>Calêndula</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete22.html" target="_blank">
+                <img src="gallery/sabonete16.jpeg" alt="Sete Ervas">
+                <p>Sete Ervas</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete23.html" target="_blank">
+                <img src="gallery/sabonete22.jpeg" alt="Carvão ativado">
+                <p>Carvão ativado</p>
+                </a>
+            </div>
+
+            <div class = "item">
+                <a href="/sabonetes/sabonete24.html" target="_blank">
+                <img src="gallery/sabonete23.jpeg" alt="Óleo de Abacate">
+                <p>Óleo de Abacate</p>
+                </a>
+            </div>
+        </div>
+    
+        <div class = "footer">
+            <div class = "col1">
+                <h3>Localização</h3>
+                <p> Novo Hamburgo - RS, Brasil <br> Enviamos para todo o Brasil via Correios.</p>
+            </div>
+            <div class = "col2">
+                <h3>Redes Sociais</h3>
+                <a href="https://www.facebook.com/1960045377407814?ref=_xav_ig_profile_page_web">
+                    <i class="fa-brands fa-facebook"></i></a>
+                <a href="https://www.instagram.com/arteira.mah/">
+                    <i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.threads.com/@arteira.mah?xmt=AQF0VS3o4XDNpq0CF3lR0_m_ekBEHL4zvUz8ubrLewckMbw">
+                    <i class="fa-brands fa-threads"></i></a>
+            </div>
+            <div class = "col3">
+                <h3>Contato</h3>
+        <p> <i class="fa-solid fa-envelope"></i>    marciamuller_33@hotmail.com</p>
+        <p> <i class="fa-brands fa-whatsapp"></i>    +55 51 99173-0555</p>
+            </div>
+        </div>
+    </body>
+    
+</html>
